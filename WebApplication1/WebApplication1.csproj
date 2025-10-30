@@ -12,6 +12,7 @@
       <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="9.0.10" />
       <PackageReference Include="Microsoft.EntityFrameworkCore.Relational.Design" Version="1.1.6" />
       <PackageReference Include="MySql.EntityFrameworkCore" Version="9.0.9" />
+      <PackageReference Include="Swashbuckle.AspNetCore" Version="9.0.6" />
     </ItemGroup>
 
 </Project>
